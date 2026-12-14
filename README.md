@@ -13,7 +13,7 @@ git restore index.html
 إذا كان هناك العديد من المشاكل في ملف index.css و اردت ان تتراجع عن اخر مرة قمت فيها بحفظ المشروع ما الامر المناسب
 git revert HEAD
 إذا اردت رفع المشروع في موقع github لاول مرة كيف تفعل ذلك
-git revert add origin https://github.com/lona-lona303/Rwnag-Alzuber
+git revert add origin [https://github.com/lona-lona303/Rwnag-Alzuber](https://github.com/rwnagcool-ship-it/Rwnag-Alzuber)
 git branch -m name
 git push -u origin main
 إذا اردت رفع التعديلات في المشروع في موقع github كيف تفعل ذلك
